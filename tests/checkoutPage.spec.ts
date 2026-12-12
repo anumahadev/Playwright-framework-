@@ -60,7 +60,7 @@ test.describe("cart page validation", () => {
         await checkoutPage.clickcontinuebutton();
     })
 
-    test.only("Validate error message for empty fields",async({page})=>{
+    test("Validate error message for empty fields",async({page})=>{
         await cartPage.clickcheckoutbutton();
         await checkoutPage.clickcontinuebutton();
         const errormsg= await checkoutPage.geterrormsg();
